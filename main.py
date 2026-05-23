@@ -30,6 +30,25 @@ def temp_converter():
 
     else:
         print("NIEPOPRAWNY WYBÓR!")
+    
+def grades_avg():
+    print("ŚREDNIA OCEN")
+    numGrades = int(input("PODAJ ILE OCEN WPISZESZ: "))
+    sum = 0.00
+    for i in range(numGrades):
+        grade = float(input(f"PODAJ OCENĘ {i + 1}: "))
+        sum += grade
+    
+    avg = sum / numGrades
+
+    print(f"ŚREDNIA OCEN WYNOSI: {avg}")
+
+    if avg >= 3.00:
+        print("UCZEŃ ZDAŁ PRZEDMIOT")
+    else:
+        print("UCZEŃ NIE ZDAŁ PRZEDMIOTU")
+        
+
 
 def main():
     print("WYBIERZ PROGRAM")
@@ -43,5 +62,9 @@ def main():
         calculator()
     elif choice == "2":
         temp_converter()
+    elif choice == "3":
+        grades_avg()
+    else:
+        print("NIEPOPRAWNY WYBÓR")
 
 main()
